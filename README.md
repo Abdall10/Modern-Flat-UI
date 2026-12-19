@@ -26,3 +26,21 @@ Full-featured, modern and clean **Admin Dashboard** built with **Next.js 14 (App
 ```bash
 npm install
 npm run dev
+```
+
+Then open http://localhost:3000 in your browser. Copy `.env.example` to `.env.local` and adjust values for your environment if needed.
+
+## Case Study
+
+This project shows how Abdallah builds admin dashboards with Next.js: a responsive sidebar/navbar layout, authentication pages and password flows, protected API routes with middleware, user-management CRUD with a data table, profile and settings pages, dashboard stat cards, and dark/light mode support.
+
+### What Abdallah Built
+
+- Next.js 14 App Router structure with React and TypeScript
+- Login, register, forgot-password, reset-password, and change-password flows
+- User-management CRUD screens backed by Drizzle ORM and SQLite
+- Responsive dashboard layout with Tailwind CSS and toast notifications
+
+## Screenshots / Demo
+
+TODO: Add screenshots and a live demo link.
